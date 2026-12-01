@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2026-12-01T20:39:00.113145+00:00",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "query_name": "dr3_positive_controls",
+      "tap_url": "https://gaia.ari.uni-heidelberg.de/tap",
+      "mode": "sync",
+      "output_format": "csv",
+      "adql": "SELECT source_id, ra, dec, parallax, parallax_error, parallax_over_error, pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, ruwe, ipd_gof_harmonic_amplitude FROM gaiadr3.gaia_source WHERE source_id IN (6513109241989477504, 5805243926609660032, 1798008584396457088, 1711956376295435520) ORDER BY source_id",
+      "output_path": "/Users/carsonolafson/Developer/experiments/2026-12-gaia-dr4-hvs/data/dr3_positive_controls.csv",
+      "sha256": "92681beb631e65c5fe31208141933462326cdb3e585ca97feee87121ffb39c8c",
+      "byte_size": 1009,
+      "row_count": 4,
+      "fetched_utc": "2026-12-01T20:39:00.112940+00:00",
+      "job_id": null
+    },
+    {
+      "query_name": "dr3_bound_controls",
+      "tap_url": "https://gaia.ari.uni-heidelberg.de/tap",
+      "mode": "sync",
+      "output_format": "csv",
+      "adql": "SELECT source_id, ra, dec, parallax, parallax_error, parallax_over_error, pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, ruwe, ipd_gof_harmonic_amplitude FROM gaiadr3.gaia_source WHERE source_id IN (4116978736071675520, 4066436552945895040, 4101236233413065600, 4251866650759679232, 4252148812904575360) ORDER BY source_id",
+      "output_path": "/Users/carsonolafson/Developer/experiments/2026-12-gaia-dr4-hvs/data/dr3_bound_controls.csv",
+      "sha256": "f6b87773fa1b338ab3b05028a4b1b7de0c308a9a4010a8b53cb63d4b95526a57",
+      "byte_size": 1288,
+      "row_count": 5,
+      "fetched_utc": "2026-12-01T20:39:00.106643+00:00",
+      "job_id": null
+    }
+  ]
+}

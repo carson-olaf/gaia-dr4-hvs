@@ -1,0 +1,21 @@
+[project]
+name = "gaia-dr4-hvs"
+version = "0.1.0"
+description = "Pre-registered Gaia DR4 Day-One Hypervelocity Star (HVS) hunt pipeline, DR3 positive-control rehearsal, and synthetic completeness calibration."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "astropy>=6.1.0",
+    "numpy>=1.26.0",
+    "requests>=2.32.0",
+    "scipy>=1.13.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["verify"]
+pythonpath = ["."]
