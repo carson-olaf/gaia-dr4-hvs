@@ -4,6 +4,10 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 data/raw/
+data/dr4_channel_a_raw_candidates.csv
+data/dr4_channel_a_zp_raw_candidates.csv
+verify/dr4_channel_a_kinematics.csv
+verify/dr4_channel_a_zp_kinematics.csv
 .DS_Store
 *.egg-info/
 

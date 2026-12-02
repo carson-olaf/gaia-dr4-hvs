@@ -1,0 +1,26 @@
+{
+  "executed_utc": "2026-12-02T15:40:01.567914+00:00",
+  "vari_agn_shard_000": {
+    "n_quasars": 8726,
+    "median_parallax_raw_mas": -0.05244,
+    "median_tentative_parallax_bias_mas": -0.052,
+    "median_parallax_corr_mas": 0.00284,
+    "iqr_parallax_raw_mas": 0.53394,
+    "iqr_parallax_corr_mas": 0.53243
+  },
+  "qso_candidates_multi_shard": [
+    {
+      "region": "000",
+      "n_quasars": 3219,
+      "median_parallax_raw_mas": -0.0674,
+      "median_tentative_parallax_bias_mas": -0.05492,
+      "median_parallax_corr_mas": -0.01
+    }
+  ],
+  "qso_candidates_combined": {
+    "n_quasars": 3219,
+    "median_parallax_raw_mas": -0.0674,
+    "median_tentative_parallax_bias_mas": -0.05492,
+    "median_parallax_corr_mas": -0.01
+  }
+}
